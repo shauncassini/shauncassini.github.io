@@ -115,3 +115,37 @@ a:hover {
 h2 {
   color: #FF6266;
 }
+
+/* A compact homepage, using the existing Terminal theme. */
+.home.post {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.home .post-content {
+  margin-top: 0;
+}
+
+.home h1 {
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  line-height: 1.2;
+  margin: 0 0 1.5rem;
+}
+
+.home h2 {
+  margin-top: 2.25rem;
+}
+
+.home li {
+  margin-bottom: 1.25rem;
+}
+
+.home a {
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 2px solid #FF6266;
+  outline-offset: 4px;
+}

@@ -1,0 +1,10 @@
+<footer class="footer site-footer">
+  <span>{{ .Site.Data.profile.name }}</span>
+  <a href="{{ "admin/" | relURL }}">Edit site</a>
+</footer>
+{{ if eq .Section "posts" }}
+<script src="{{ "assets/main.js" | absURL }}"></script>
+<script src="{{ "assets/prism.js" | absURL }}"></script>
+<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+{{ end }}
+{{ partial "extended_footer.html" . }}

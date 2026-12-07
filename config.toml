@@ -34,21 +34,3 @@ paginate = 5
     [languages.en.params.logo]
       logoText = "Shaun Rafael Cassini"
       logoHomeLink = "/"
-
-  [[languages.en.menu.main]]
-    identifier = "publications"
-    name = "Publications"
-    url = "/#publications"
-    weight = 1
-
-  [[languages.en.menu.main]]
-    identifier = "posts"
-    name = "Posts"
-    url = "/posts/"
-    weight = 2
-
-  [[languages.en.menu.main]]
-    identifier = "words"
-    name = "Words"
-    url = "/words/"
-    weight = 3

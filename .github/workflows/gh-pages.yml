@@ -22,7 +22,7 @@ jobs:
           hugo-version: '0.125.7'
 
       - name: Build
-        run: hugo --minify --destination _site
+        run: hugo --minify --cleanDestinationDir --destination _site
 
       - name: Upload site
         uses: actions/upload-artifact@v4

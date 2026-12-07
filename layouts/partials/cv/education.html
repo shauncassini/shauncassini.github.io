@@ -1,0 +1,10 @@
+{{ range .education }}
+<div class="cv-entry">
+  <p class="cv-date">{{ .period }}</p>
+  <div class="cv-entry-content">
+    <h3>{{ .qualification }}</h3>
+    <p class="cv-role">{{ .institution }}</p>
+    <div class="cv-details">{{ .details | markdownify }}</div>
+  </div>
+</div>
+{{ end }}

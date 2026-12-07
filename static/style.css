@@ -1,151 +1,64 @@
-a:hover {
-    color: #FF6266;
+/* Keep the original Terminal palette and the interactive hexagon post. */
+a:hover { color: #ff6266; }
+a:focus-visible { outline: 2px solid #ff6266; outline-offset: 5px; }
+h2 { color: #ff6266; }
+.post.image { display: block; margin-left: auto; margin-right: auto; width: 60%; }
+.code-toolbar { border-left: none; border-right: none; padding: 1% 0; }
+
+/* A small, typeset CV. */
+.cv-nav { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin-top: 1.35rem; font-size: .85rem; }
+.cv-nav a { text-decoration: none; }
+.cv-nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.home.cv { padding: 0; }
+.home h1, .admin-page h1 { font-size: clamp(1.8rem, 5vw, 2.35rem); line-height: 1.2; margin: 0 0 .8rem; }
+.cv-headline { color: #ff6266; margin: 0 0 1.3rem; font-size: 1.05rem; }
+.cv-summary { max-width: 68ch; margin: 0 0 1.25rem; }
+.profile-links { display: flex; flex-wrap: wrap; gap: 1.4rem; margin: 0; padding: 0; list-style: none; }
+.profile-links a { text-decoration: none; border-bottom: 1px solid #ff6266; padding-bottom: .15rem; }
+.cv-section { margin-top: 3.5rem; scroll-margin-top: 1.5rem; }
+.home .cv-section h2 { font-size: 1rem; font-weight: 500; letter-spacing: .035em; margin: 0 0 1.6rem; padding-top: .9rem; border-top: 1px solid #ff62664d; }
+.cv-entry { display: grid; grid-template-columns: 9.4rem minmax(0, 1fr); column-gap: 1.5rem; margin-bottom: 1.9rem; }
+.cv-date { margin: .1rem 0 0; font-size: .8rem; color: #bbb7c4; line-height: 1.6; }
+.home .cv-entry h3 { margin: 0 0 .35rem; font-size: 1rem; line-height: 1.5; }
+.cv-role { margin: 0 0 .6rem; color: #bbb7c4; font-size: .85rem; }
+.cv-details { font-size: .9rem; }
+.cv-details p { margin: .4rem 0 0; }
+.cv-details ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+.cv-details li { padding-left: .2rem; margin-bottom: .7rem; }
+.cv-details li:last-child { margin-bottom: 0; }
+.cv-entry-content { min-width: 0; }
+.cv-entry-content a { text-underline-offset: .18em; }
+.publication-authors { font-size: .85rem; margin-top: .5rem; }
+.publication-authors p { margin: 0; }
+.publication-venue { font-size: .8rem; color: #bbb7c4; margin: .35rem 0 0; }
+.writing-intro { padding-bottom: 1.25rem; position: relative; margin: 0 0 1.5rem; }
+.writing-intro::after { content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 8px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='8' viewBox='0 0 24 8'%3E%3Cpath d='M0 4 Q6 0 12 4 T24 4' fill='none' stroke='%23ff6266' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: repeat-x; }
+.writing-links { list-style: none; padding: 0; margin: 0 0 1.25rem; }
+.writing-links li { margin-bottom: 1rem; }
+.writing-links p { font-size: .85rem; color: #bbb7c4; margin: .5rem 0 0; }
+.all-posts { font-size: .85rem; }
+.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 3.5rem; padding: 1.25rem 0 0; border-top: 1px solid #ffffff25; color: #bbb7c4; font-size: .75rem; }
+.site-footer a { color: inherit; }
+.eyebrow { color: #ff6266; font-size: .85rem; }
+.editor-button { display: inline-block; padding: .75rem 1.1rem; margin: 1rem 0; border: 1px solid #ff6266; text-decoration: none; }
+.editor-button:hover { background: #ff6266; color: #211f28; }
+.editor-note { font-size: .85rem; color: #bbb7c4; }
+.editor-sections { margin: 2.5rem 0; }
+.editor-sections dt { color: #ff6266; margin-top: 1.5rem; }
+.editor-sections dd { margin: .4rem 0 0; }
+@media (max-width: 600px) {
+  .cv-nav { gap: .6rem 1.1rem; font-size: .8rem; }
+  .cv-entry { grid-template-columns: 1fr; row-gap: .45rem; }
+  .cv-date { font-size: .75rem; }
+  .cv-section { margin-top: 2.75rem; }
+  .cv-entry { margin-bottom: 1.75rem; }
 }
-
-.button.holder {
-    width: 100%;
-    padding-top: 10px;
-    display:inline-block;
-    
-}
-
-.button.link {
-    transform: translate(0px, 0px);
-    box-shadow: 0px 0px grey;
-    transition: color 0.1s, background-color 0.1s, transform 0.1s, box-shadow 0.1s;    
-}
-.button.link:hover {
-    background-color: #FF6266;
-    color: #211F28;
-    transform: translate(3px, -3px);
-    box-shadow: -4px 4px grey;
-    transition: background-color 0.2s, color 0.2S, transform 0.2s, box-shadow 0.2s; 
-}
-
-.button.shuffled {
-    margin-left: 30%;
-    user-select: none;
-    margin-right: 30%;
-    width: 40%;
-    text-align: center;
-    height: 40px;
-    cursor: pointer;
-    outline: none;
-    /* color: #211F28;
-    background-color: #ED6C6B; */
-    
-    border-style: solid;
-    border-width: 2px;
-    border-color: #FF6266;
-    /* box-shadow: 0 3px #999;  */
-}
-
-.button.shuffled:hover {
-    color: #211F28;
-    background-color: #FF6266;
-}
-
-.button:active {
-    /* background-color: #3e8e41; */
-    transform: translateY(4px);
-}
-
-
-#first, #third {
-    width: 25%; /* The width is 20%, by default */
-    height: 50px;
-  }
-
-#second {
-    width: 25%; /* The width is 60%, by default */
-    height: 50px;
-}
-
-/* Use a media query to add a breakpoint at 800px: */
-@media screen and (max-width: 600px) {
-    #first, #second, #third {
-        width: 25%; /* The width is 100%, when the viewport is 800px or smaller */
-    }
-    .button.shuffled {
-        width: 100%;
-        margin-left: 0;
-        margin-right: 0;
-    }
-}
-
-.post-rating {
-    font-size: 13pt;
-}
-
-.post-title.main {
-    text-align: center;
-    font-size: 30pt;
-}
-
-.section-title.main {
-    font-size: 25pt;
-    text-align: center;
-    color:#FF6266;
-}
-
-.section-title.main.words {
-    margin-top: 20pt;
-}
-
-/* Hexagon Stuff */
-
-.post.image {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    width: 60%;
-}
-
-.code-toolbar {
-    border-left: none;
-    border-right: none;
-    padding-top: 1%;
-    padding-bottom: 1%;
-}
-
-.highlight:focus {
-  background-color: red;
-}
-
-h2 {
-  color: #FF6266;
-}
-
-/* A compact homepage, using the existing Terminal theme. */
-.home.post {
-  margin-bottom: 0;
-  padding-bottom: 0;
-  border-bottom: 0;
-}
-
-.home .post-content {
-  margin-top: 0;
-}
-
-.home h1 {
-  font-size: clamp(1.8rem, 5vw, 2.4rem);
-  line-height: 1.2;
-  margin: 0 0 1.5rem;
-}
-
-.home h2 {
-  margin-top: 2.25rem;
-}
-
-.home li {
-  margin-bottom: 1.25rem;
-}
-
-.home a {
-  overflow-wrap: anywhere;
-}
-
-a:focus-visible {
-  outline: 2px solid #FF6266;
-  outline-offset: 4px;
+@media print {
+  .header, .profile-links, .site-footer, #writing { display: none; }
+  body, .container { background: white !important; color: black !important; max-width: none; padding: 0; border: 0; }
+  .content { margin: 0; }
+  .cv-section { margin-top: 1.5rem; }
+  .cv-entry { break-inside: avoid; }
+  .cv-date, .cv-role, .publication-venue { color: #444; }
+  a { color: inherit; }
 }

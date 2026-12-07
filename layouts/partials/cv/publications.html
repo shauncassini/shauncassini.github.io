@@ -1,0 +1,10 @@
+{{ range .publications }}
+<div class="cv-entry publication">
+  <p class="cv-date">{{ .year }}</p>
+  <div class="cv-entry-content">
+    <h3>{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
+    <div class="publication-authors">{{ .authors | markdownify }}</div>
+    <p class="publication-venue">{{ .venue }}</p>
+  </div>
+</div>
+{{ end }}

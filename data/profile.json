@@ -2,7 +2,7 @@
   "header_name": "Shaun Rafael Cassini",
   "name": "Shaun Cassini",
   "headline": "PhD researcher in Speech and Language AI",
-  "summary": "I'm at the University of Sheffield, working on prosody in speech-to-speech translation and speech representations: not just what we say, but how we say it. Previously at Cohere, building open speech models.",
+  "summary": "I research prosody in speech-to-speech translation and speech representations at the University of Sheffield. Previously at Cohere.",
   "links": [
     {
       "label": "GitHub",
@@ -16,7 +16,7 @@
   "sections": [
     {
       "kind": "experience",
-      "title": "Selected experience",
+      "title": "Experience",
       "enabled": true
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "kind": "writing",
-      "title": "Away from the thesis",
+      "title": "Posts",
       "enabled": true
     }
   ],
@@ -40,7 +40,7 @@
       "organization": "Cohere",
       "role": "Applied ML & Multimodal Foundations · Internship",
       "period": "Jan–Dec 2026",
-      "details": "- Helped build [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0). **Developed its word-level timestamping system**, improved verbatim transcription, applied data selection methods and owned model evaluation.\n- Built [Cohere Transcribe Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026) with Sebastian Vincent. Released in July 2026; subsequently used as the base for Sirocco-ASR and Sygma-ASR.\n- Contributed to [CAT+](https://aclanthology.org/2026.wmt-main.70/), analysing how ASR errors affect machine translation and preparing speech translation training data."
+      "details": "- Contributed to [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0). **Developed its word-level timestamping system**, improved verbatim transcription, applied data selection methods and owned model evaluation.\n- Built [Cohere Transcribe Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026).\n- Contributed to [CAT+](https://aclanthology.org/2026.wmt-main.70/), analysing how ASR errors affect machine translation and preparing speech translation training data."
     },
     {
       "organization": "Ego",
@@ -72,7 +72,7 @@
       "institution": "University of Sheffield",
       "qualification": "MComp · Computer Science with Artificial Intelligence",
       "period": "2018–2022",
-      "details": "Undergraduate teaching assistant in Java, computational theory and logic."
+      "details": ""
     }
   ],
   "publications": [
@@ -86,9 +86,10 @@
     {
       "title": "North Small Translate: Advanced Cost-Effective Translation (Cohere CAT+)",
       "url": "https://aclanthology.org/2026.wmt-main.70/",
-      "authors": "Tom Kocmi et al., including **Shaun Cassini**.",
+      "authors": "Tom Kocmi, Alexandre Berard, Phil Blunsom, Samuel Cahyawijaya, **Shaun Cassini**, Ona De Gibert, Aidan Gomez, Nithya Govindarajan, Shun Kiyono, Olivia Lasche, Lawrence Rogers, Kelly Marchisio, Nikita Moghe, Yash More, Camila Moran-Hidalgo, Yiyang Nan, Michael Sachs, Trisha Starostina, Daan Van Stigt, Spencer Rarrick, Sebastian Vincent, Ivan Zhang and Nicholas Frosst.",
       "venue": "WMT",
-      "year": "2026"
+      "year": "2026",
+      "authors_short": "Tom Kocmi et al., including **Shaun Cassini**."
     },
     {
       "title": "Emphasis Sensitivity in Speech Representations",
@@ -99,12 +100,12 @@
     }
   ],
   "writing": {
-    "intro": "Occasional posts on puzzles, algorithms and things I got a bit too interested in.",
+    "intro": "",
     "links": [
       {
         "title": "Solving the magic hexagon with an evolutionary algorithm",
         "url": "/posts/hexagon/",
-        "description": "An “impossible” Christmas present, a lot of shuffling, and an evolutionary algorithm."
+        "description": ""
       }
     ]
   }

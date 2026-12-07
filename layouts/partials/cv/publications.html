@@ -3,7 +3,15 @@
   <p class="cv-date">{{ .year }}</p>
   <div class="cv-entry-content">
     <h3>{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</h3>
+    {{ if .authors_short }}
+    <div class="publication-authors">{{ .authors_short | markdownify }}</div>
+    <details class="publication-author-list">
+      <summary>All authors<span class="visually-hidden"> of {{ .title }}</span></summary>
+      <div class="publication-authors">{{ .authors | markdownify }}</div>
+    </details>
+    {{ else }}
     <div class="publication-authors">{{ .authors | markdownify }}</div>
+    {{ end }}
     <p class="publication-venue">{{ .venue }}</p>
   </div>
 </div>

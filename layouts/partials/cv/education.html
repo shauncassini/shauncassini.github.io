@@ -4,7 +4,7 @@
   <div class="cv-entry-content">
     <h3>{{ .qualification }}</h3>
     <p class="cv-role">{{ .institution }}</p>
-    <div class="cv-details">{{ .details | markdownify }}</div>
+    {{ with .details }}<div class="cv-details">{{ . | markdownify }}</div>{{ end }}
   </div>
 </div>
 {{ end }}

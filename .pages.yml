@@ -124,6 +124,12 @@ content:
           - name: url
             label: URL
             type: string
+          - name: authors_short
+            label: Short author line (optional)
+            description: When filled in, the full author list appears under All authors.
+            type: rich-text
+            options:
+              media: false
           - name: authors
             description: Bold your name to highlight it in the author list.
             type: rich-text

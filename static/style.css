@@ -1,7 +1,18 @@
-/* Keep the original Terminal palette and the interactive hexagon post. */
-a:hover { color: #ff6266; }
-a:focus-visible { outline: 2px solid #ff6266; outline-offset: 5px; }
-h2 { color: #ff6266; }
+/* Pastel accents on the original dark Terminal layout. */
+:root {
+  --background: #221f29;
+  --color: #f0eee9;
+  --accent: #ffad9b;
+  --muted: #b2bbb6;
+  --section-accent: #c0caef;
+  --rule: #c0caef33;
+}
+body { background: var(--background); }
+.header__logo::after { opacity: .65; }
+/* Preserve the interactive hexagon post. */
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+h2 { color: var(--section-accent); }
 .post.image { display: block; margin-left: auto; margin-right: auto; width: 60%; }
 .code-toolbar { border-left: none; border-right: none; padding: 1% 0; }
 
@@ -11,16 +22,16 @@ h2 { color: #ff6266; }
 .cv-nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .home.cv { padding: 0; }
 .home h1, .admin-page h1 { font-size: clamp(1.8rem, 5vw, 2.35rem); line-height: 1.2; margin: 0 0 .8rem; }
-.cv-headline { color: #ff6266; margin: 0 0 1.3rem; font-size: 1.05rem; }
+.cv-headline { color: var(--accent); margin: 0 0 1.3rem; font-size: 1.05rem; }
 .cv-summary { max-width: 68ch; margin: 0 0 1.25rem; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 1.4rem; margin: 0; padding: 0; list-style: none; }
-.profile-links a { text-decoration: none; border-bottom: 1px solid #ff6266; padding-bottom: .15rem; }
+.profile-links a { text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: .15rem; }
 .cv-section { margin-top: 3.5rem; scroll-margin-top: 1.5rem; }
-.home .cv-section h2 { font-size: 1rem; font-weight: 500; letter-spacing: .035em; margin: 0 0 1.6rem; padding-top: .9rem; border-top: 1px solid #ff62664d; }
+.home .cv-section h2 { font-size: 1rem; font-weight: 500; letter-spacing: .035em; margin: 0 0 1.6rem; padding-top: .9rem; border-top: 1px solid var(--rule); }
 .cv-entry { display: grid; grid-template-columns: 9.4rem minmax(0, 1fr); column-gap: 1.5rem; margin-bottom: 1.9rem; }
-.cv-date { margin: .1rem 0 0; font-size: .8rem; color: #bbb7c4; line-height: 1.6; }
+.cv-date { margin: .1rem 0 0; font-size: .8rem; color: var(--muted); line-height: 1.6; }
 .home .cv-entry h3 { margin: 0 0 .35rem; font-size: 1rem; line-height: 1.5; }
-.cv-role { margin: 0 0 .6rem; color: #bbb7c4; font-size: .85rem; }
+.cv-role { margin: 0 0 .6rem; color: var(--muted); font-size: .85rem; }
 .cv-details { font-size: .9rem; }
 .cv-details p { margin: .4rem 0 0; }
 .cv-details ul { margin: .5rem 0 0; padding-left: 1.2rem; }
@@ -30,22 +41,28 @@ h2 { color: #ff6266; }
 .cv-entry-content a { text-underline-offset: .18em; }
 .publication-authors { font-size: .85rem; margin-top: .5rem; }
 .publication-authors p { margin: 0; }
-.publication-venue { font-size: .8rem; color: #bbb7c4; margin: .35rem 0 0; }
-.writing-intro { padding-bottom: 1.25rem; position: relative; margin: 0 0 1.5rem; }
-.writing-intro::after { content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 8px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='8' viewBox='0 0 24 8'%3E%3Cpath d='M0 4 Q6 0 12 4 T24 4' fill='none' stroke='%23ff6266' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: repeat-x; }
+.publication-venue { font-size: .8rem; color: var(--muted); margin: .35rem 0 0; }
+.writing-intro { margin: 0 0 1.5rem; }
 .writing-links { list-style: none; padding: 0; margin: 0 0 1.25rem; }
-.writing-links li { margin-bottom: 1rem; }
-.writing-links p { font-size: .85rem; color: #bbb7c4; margin: .5rem 0 0; }
+.writing-links li { margin-bottom: 1.5rem; }
+.writing-links > li > a { text-decoration: underline wavy #ff7759; text-underline-offset: .45em; text-decoration-thickness: 1px; }
+.writing-links p { font-size: .85rem; color: var(--muted); margin: .5rem 0 0; }
 .all-posts { font-size: .85rem; }
-.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 3.5rem; padding: 1.25rem 0 0; border-top: 1px solid #ffffff25; color: #bbb7c4; font-size: .75rem; }
+.site-footer { opacity: 1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 3.5rem; padding: 1.25rem 0 0; border-top: 1px solid var(--rule); color: var(--muted); font-size: .75rem; }
 .site-footer a { color: inherit; }
-.eyebrow { color: #ff6266; font-size: .85rem; }
-.editor-button { display: inline-block; padding: .75rem 1.1rem; margin: 1rem 0; border: 1px solid #ff6266; text-decoration: none; }
-.editor-button:hover { background: #ff6266; color: #211f28; }
-.editor-note { font-size: .85rem; color: #bbb7c4; }
+.editor-button { display: inline-block; padding: .75rem 1.1rem; margin: 1rem 0; border: 1px solid var(--accent); text-decoration: none; }
+.editor-button:hover { background: var(--accent); color: var(--background); }
+.editor-note { font-size: .85rem; color: var(--muted); }
 .editor-sections { margin: 2.5rem 0; }
-.editor-sections dt { color: #ff6266; margin-top: 1.5rem; }
+.editor-sections dt { color: var(--accent); margin-top: 1.5rem; }
 .editor-sections dd { margin: .4rem 0 0; }
+/* Long citations expand without JavaScript. */
+.publication-author-list { margin-top: .45rem; }
+.publication-author-list summary { cursor: pointer; width: fit-content; color: var(--muted); font-size: .8rem; }
+.publication-author-list summary:hover { color: var(--accent); }
+.publication-author-list summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.publication-author-list[open] .publication-authors { border-left: 1px solid var(--rule); padding-left: .8rem; margin: .75rem 0; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 @media (max-width: 600px) {
   .cv-nav { gap: .6rem 1.1rem; font-size: .8rem; }
   .cv-entry { grid-template-columns: 1fr; row-gap: .45rem; }
@@ -54,6 +71,7 @@ h2 { color: #ff6266; }
   .cv-entry { margin-bottom: 1.75rem; }
 }
 @media print {
+  :root { --background: #fff; --color: #000; --accent: #333; --section-accent: #333; --muted: #444; --rule: #bbb; }
   .header, .profile-links, .site-footer, #writing { display: none; }
   body, .container { background: white !important; color: black !important; max-width: none; padding: 0; border: 0; }
   .content { margin: 0; }

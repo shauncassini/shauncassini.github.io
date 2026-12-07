@@ -1,4 +1,4 @@
-<p class="writing-intro">{{ .writing.intro }}</p>
+{{ with .writing.intro }}<p class="writing-intro">{{ . }}</p>{{ end }}
 <ul class="writing-links">
   {{ range .writing.links }}
   <li><a href="{{ .url }}">{{ .title }}</a>{{ with .description }}<p>{{ . }}</p>{{ end }}</li>

@@ -43,29 +43,17 @@
       "details": "- Contributed to [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0). **Developed its word-level timestamping system**, improved verbatim transcription, applied data selection methods and owned model evaluation.\n- Built [Cohere Transcribe Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026).\n- Contributed to [CAT+](https://aclanthology.org/2026.wmt-main.70/), analysing how ASR errors affect machine translation and preparing speech translation training data."
     },
     {
-      "organization": "Ego",
-      "role": "AI Research Consultant",
-      "period": "Aug–Nov 2025",
-      "details": "Researched AI game characters in a sandboxed text simulation."
-    },
-    {
-      "organization": "Lobium",
-      "role": "Machine Learning Consultant",
-      "period": "Feb–Jun 2025",
-      "details": "Developed NLP pipelines and evaluations for legal applications."
-    },
-    {
-      "organization": "Mycelium",
-      "role": "Freelance Machine Learning Engineer",
-      "period": "Dec 2022–Oct 2023",
-      "details": "Built a product to extract structured sustainability data from corporate PDF reports."
+      "organization": "Freelance",
+      "role": "Machine Learning Engineer & Consultant",
+      "period": "2022–2025",
+      "details": "**Ego** · AI Research Consultant · Aug–Nov 2025  \nResearched AI game characters in a sandboxed text simulation.\n\n**Lobium** · Machine Learning Consultant · Feb–Jun 2025  \nDeveloped NLP pipelines and evaluations for legal applications.\n\n**Mycelium** · Machine Learning Engineer · Dec 2022–Oct 2023  \nBuilt a product to extract structured sustainability data from corporate PDF reports."
     }
   ],
   "education": [
     {
       "institution": "University of Sheffield",
       "qualification": "PhD · Speech and Language AI",
-      "period": "Apr 2023–present",
+      "period": "Apr 2023–Sept 2027 (expected)",
       "details": "Research into prosody in speech-to-speech translation and speech representations."
     },
     {

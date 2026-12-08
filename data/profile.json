@@ -40,7 +40,7 @@
       "organization": "Cohere",
       "role": "Applied ML & Multimodal Foundations · Internship",
       "period": "Jan–Dec 2026",
-      "details": "- Contributed to [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0). **Developed its word-level timestamping system**, improved verbatim transcription, applied data selection methods and owned model evaluation.\n- Built [Cohere Transcribe Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026).\n- Contributed to [CAT+](https://aclanthology.org/2026.wmt-main.70/), analysing how ASR errors affect machine translation and preparing speech translation training data."
+      "details": "- Contributed to Cohere Transcribe 2.0. **Developed its word-level timestamping system**, improved verbatim transcription, applied data selection methods and owned model evaluation.  \n  [Report](https://github.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/blob/main/cohere_transcribe_2_0_report.pdf) · [Blog](https://cohere.com/blog/transcribe-2) · [HF](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)\n- Built Cohere Transcribe Arabic.  \n  [Blog](https://cohere.com/blog/transcribe-arabic) · [HF](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026)\n- Contributed to CAT+, analysing how ASR errors affect machine translation and preparing speech translation training data.  \n  [Paper](https://aclanthology.org/2026.wmt-main.70/) · [Blog](https://cohere.com/blog/north-small-translate) · [HF](https://huggingface.co/CohereLabs/North-Small-Translate-1.0)"
     },
     {
       "organization": "Freelance",

@@ -1,0 +1,112 @@
+{
+  "header_name": "Shaun Rafael Cassini",
+  "name": "Shaun Cassini",
+  "headline": "PhD researcher in Speech and Language AI",
+  "summary": "I research prosody in speech-to-speech translation and speech representations at the University of Sheffield. Previously at Cohere.",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/shauncassini"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/s-cassini/"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "experience",
+      "title": "Experience",
+      "enabled": true
+    },
+    {
+      "kind": "education",
+      "title": "Education",
+      "enabled": true
+    },
+    {
+      "kind": "publications",
+      "title": "Publications",
+      "enabled": true
+    },
+    {
+      "kind": "writing",
+      "title": "Posts",
+      "enabled": true
+    }
+  ],
+  "experience": [
+    {
+      "organization": "Cohere",
+      "role": "Applied ML & Multimodal Foundations · Internship",
+      "period": "Jan–Dec 2026",
+      "details": "- Contributed to [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0). **Developed its word-level timestamping system**, improved verbatim transcription, applied data selection methods and owned model evaluation.\n- Built [Cohere Transcribe Arabic](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026).\n- Contributed to [CAT+](https://aclanthology.org/2026.wmt-main.70/), analysing how ASR errors affect machine translation and preparing speech translation training data."
+    },
+    {
+      "organization": "Ego",
+      "role": "AI Research Consultant",
+      "period": "Aug–Nov 2025",
+      "details": "Researched AI game characters in a sandboxed text simulation."
+    },
+    {
+      "organization": "Lobium",
+      "role": "Machine Learning Consultant",
+      "period": "Feb–Jun 2025",
+      "details": "Developed NLP pipelines and evaluations for legal applications."
+    },
+    {
+      "organization": "Mycelium",
+      "role": "Freelance Machine Learning Engineer",
+      "period": "Dec 2022–Oct 2023",
+      "details": "Built a product to extract structured sustainability data from corporate PDF reports."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Sheffield",
+      "qualification": "PhD · Speech and Language AI",
+      "period": "Apr 2023–present",
+      "details": "Research into prosody in speech-to-speech translation and speech representations."
+    },
+    {
+      "institution": "University of Sheffield",
+      "qualification": "MComp · Computer Science with Artificial Intelligence",
+      "period": "2018–2022",
+      "details": ""
+    }
+  ],
+  "publications": [
+    {
+      "title": "Cohere Transcribe 2.0: Robust Speech Recognition with Timestamps",
+      "url": "https://github.com/Cohere-Labs/cohere-transcribe-2.0-tech-report/blob/main/cohere_transcribe_2_0_report.pdf",
+      "authors": "Julian Mack, Ekagra Ranjan, **Shaun Cassini**, Bharat Venkitesh, Dhruti Joshi, Pierre Richemond and Acyr Locatelli.",
+      "venue": "Cohere technical report",
+      "year": "2026"
+    },
+    {
+      "title": "North Small Translate: Advanced Cost-Effective Translation (Cohere CAT+)",
+      "url": "https://aclanthology.org/2026.wmt-main.70/",
+      "authors": "Tom Kocmi, Alexandre Berard, Phil Blunsom, Samuel Cahyawijaya, **Shaun Cassini**, Ona De Gibert, Aidan Gomez, Nithya Govindarajan, Shun Kiyono, Olivia Lasche, Lawrence Rogers, Kelly Marchisio, Nikita Moghe, Yash More, Camila Moran-Hidalgo, Yiyang Nan, Michael Sachs, Trisha Starostina, Daan Van Stigt, Spencer Rarrick, Sebastian Vincent, Ivan Zhang and Nicholas Frosst.",
+      "venue": "WMT",
+      "year": "2026",
+      "authors_short": "Tom Kocmi et al., including **Shaun Cassini**."
+    },
+    {
+      "title": "Emphasis Sensitivity in Speech Representations",
+      "url": "https://arxiv.org/abs/2508.11566",
+      "authors": "**Shaun Cassini**, Thomas Hain and Anton Ragni.",
+      "venue": "IEEE ASRU",
+      "year": "2025"
+    }
+  ],
+  "writing": {
+    "intro": "",
+    "links": [
+      {
+        "title": "Solving the magic hexagon with an evolutionary algorithm",
+        "url": "/posts/hexagon/",
+        "description": ""
+      }
+    ]
+  }
+}

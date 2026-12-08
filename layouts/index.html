@@ -1,0 +1,21 @@
+{{ define "main" }}
+{{ $profile := .Site.Data.profile }}
+<article class="home cv">
+  <div class="cv-intro">
+    <h1>{{ $profile.name }}</h1>
+    <p class="cv-headline">{{ $profile.headline }}</p>
+    <p class="cv-summary">{{ $profile.summary }}</p>
+    <ul class="profile-links" aria-label="Profile links">
+      {{ range $profile.links }}<li><a href="{{ .url }}">{{ .label }} <span aria-hidden="true">↗</span></a></li>{{ end }}
+    </ul>
+  </div>
+  {{ range $profile.sections }}
+    {{ if and .enabled (in (slice "experience" "education" "publications" "writing") .kind) }}
+    <section class="cv-section" id="{{ .kind }}" aria-labelledby="heading-{{ .kind }}">
+      <h2 id="heading-{{ .kind }}">{{ .title }}</h2>
+      {{ partial (printf "cv/%s.html" .kind) $profile }}
+    </section>
+    {{ end }}
+  {{ end }}
+</article>
+{{ end }}

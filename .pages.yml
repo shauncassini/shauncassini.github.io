@@ -1,0 +1,217 @@
+# Pages CMS edits these files directly in the selected GitHub branch.
+# Reference: https://pagescms.org/docs/configuration/
+content:
+  - name: profile
+    label: CV & homepage
+    type: file
+    path: data/profile.json
+    operations: false
+    fields:
+      - name: header_name
+        label: Name in the header
+        type: string
+        required: true
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: headline
+        label: Headline
+        type: string
+      - name: summary
+        label: Introduction
+        type: text
+      - name: links
+        label: Profile links
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}'
+        fields:
+          - name: label
+            type: string
+            required: true
+          - name: url
+            label: URL
+            type: string
+            required: true
+      - name: sections
+        label: Homepage sections
+        description: Drag sections to change their order; switch off a section to hide it.
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: '{title}'
+        fields:
+          - name: kind
+            label: Section
+            type: select
+            required: true
+            options:
+              values:
+                - value: experience
+                  label: Experience
+                - value: education
+                  label: Education
+                - value: publications
+                  label: Publications
+                - value: writing
+                  label: Writing
+          - name: title
+            label: Heading
+            type: string
+            required: true
+          - name: enabled
+            label: Show on the homepage
+            type: boolean
+            default: true
+      - name: experience
+        label: Experience
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{organization} — {role}'
+        fields:
+          - name: organization
+            label: Organisation
+            type: string
+            required: true
+          - name: role
+            type: string
+            required: true
+          - name: period
+            label: Dates
+            type: string
+          - name: details
+            type: rich-text
+            options:
+              media: false
+      - name: education
+        label: Education
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{qualification} — {institution}'
+        fields:
+          - name: institution
+            type: string
+            required: true
+          - name: qualification
+            type: string
+            required: true
+          - name: period
+            label: Dates
+            type: string
+          - name: details
+            type: rich-text
+            options:
+              media: false
+      - name: publications
+        label: Publications
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: title
+            type: string
+            required: true
+          - name: url
+            label: URL
+            type: string
+          - name: authors_short
+            label: Short author line (optional)
+            description: When filled in, the full author list appears under All authors.
+            type: rich-text
+            options:
+              media: false
+          - name: authors
+            description: Bold your name to highlight it in the author list.
+            type: rich-text
+            options:
+              media: false
+          - name: venue
+            type: string
+          - name: year
+            type: string
+      - name: writing
+        label: Writing
+        type: object
+        fields:
+          - name: intro
+            label: Introduction
+            type: text
+          - name: links
+            label: Selected posts
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{title}'
+            fields:
+              - name: title
+                type: string
+                required: true
+              - name: url
+                label: URL
+                type: string
+                required: true
+              - name: description
+                type: text
+
+  - name: posts
+    label: Posts
+    type: collection
+    path: content/posts
+    format: yaml-frontmatter
+    subfolders: false
+    exclude:
+      - _index.md
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+      - name: draft
+        label: Draft (unpublished)
+        type: boolean
+        default: true
+      - name: description
+        type: text
+      - name: tags
+        type: string
+        list: true
+      - name: body
+        label: Post content
+        description: Markdown source keeps the existing maths, HTML and Hugo shortcodes intact.
+        type: code
+        options:
+          format: markdown
+
+  - name: personal
+    label: Personal
+    type: group
+    items:
+      - name: words
+        label: Words (unpublished)
+        type: file
+        path: personal/words.json
+        list: true
+        operations: false
+        fields:
+          - name: word
+            type: string
+            required: true
+          - name: definition
+            type: text
+
+settings:
+  content:
+    # Preserve existing post metadata that is not exposed in the form.
+    merge: true

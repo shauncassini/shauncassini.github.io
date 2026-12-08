@@ -4,78 +4,33 @@ theme = "terminal"
 paginate = 5
 
 [params]
-  # dir name of your main content (default is `content/posts`).
-  # the list of set content will show up on your index page (baseurl).
-  contentTypeName = ""
-
-  # ["orange", "blue", "red", "green", "pink"]
+  contentTypeName = "posts"
   themeColor = "red"
-
-  # if you set this to 0, only submenu trigger will be visible
   showMenuItems = 4
-
-  # show selector to switch language
   showLanguageSelector = false
-
-  # set theme to full screen width
   fullWidthTheme = false
-
-  # center theme with default width
   centerTheme = true
-
-  # if your resource directory contains an image called `cover.(jpg|png|webp)`,
-  # then the file will be used as a cover automatically.
-  # With this option you don't have to put the `cover` param in a front-matter.
   autoCover = true
-
-  # set post to show the last updated
-  # If you use git, you can set `enableGitInfo` to `true` and then post will automatically get the last updated
   showLastUpdated = false
 
-  # set a custom favicon (default is a `themeColor` square)
-  # favicon = "favicon.ico"
+[languages.en]
+  languageName = "English"
+  languageCode = "en-GB"
+  title = "Shaun Cassini"
+  copyright = ""
 
-  # Provide a string as a prefix for the last update date. By default, it looks like this: 2020-xx-xx [Updated: 2020-xx-xx] :: Author
-  # updatedDatePrefix = "Updated"
-
-  # set all headings to their default size (depending on browser settings)
-  # it's set to `true` by default
-  # oneHeadingSize = false
-
-
-[params.twitter]
-  # set Twitter handles for Twitter cards
-  # see https://developer.twitter.com/en/docs/tweets/optimize-with-cards/guides/getting-started#card-and-content-attribution
-  # do not include @
-  creator = ""
-  site = ""
-
-[languages]
-  [languages.en]
-    languageName = "English"
-    title = "Shaun Cassini"
-    subtitle = "This is my personal website, where you'll find posts, papers, and whatever else comes to mind."
+  [languages.en.params]
+    subtitle = "PhD researcher in Speech and Language AI at the University of Sheffield. Previously at Cohere."
     owner = "Shaun Cassini"
-    keywords = "Shaun Cassini, University of Sheffield, Personal Website"
-    copyright = ""
-    menuMore = ""
-    readMore = ""
+    keywords = "Shaun Cassini, speech, prosody, speech translation, University of Sheffield, Cohere"
+    menuMore = "More"
+    readMore = "Read more"
     readOtherPosts = "Read other posts"
     newerPosts = "Newer posts"
     olderPosts = "Older posts"
-    missingContentMessage = "Page not found..."
+    missingContentMessage = "Page not found."
     missingBackButtonLabel = "Back to home page"
 
     [languages.en.params.logo]
       logoText = "Shaun Rafael Cassini"
       logoHomeLink = "/"
-
-    [languages.en.menu]
-      [[languages.en.menu.main]]
-        identifier = "posts"
-        name = "Posts"
-        url = "/posts"
-      [[languages.en.menu.main]]
-        identifier = "words"
-        name = "Words"
-        url = "/words"

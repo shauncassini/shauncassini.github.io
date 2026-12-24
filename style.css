@@ -22,7 +22,7 @@ h2 { color: var(--section-accent); }
 .cv-nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .home.cv { padding: 0; }
 .home h1, .admin-page h1 { font-size: clamp(1.8rem, 5vw, 2.35rem); line-height: 1.2; margin: 0 0 .8rem; }
-.cv-headline { color: var(--accent); margin: 0 0 1.3rem; font-size: 1.05rem; }
+.cv-headline { text-wrap: balance; color: var(--accent); margin: 0 0 1.3rem; font-size: 1.05rem; }
 .cv-summary { max-width: 68ch; margin: 0 0 1.25rem; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 1.4rem; margin: 0; padding: 0; list-style: none; }
 .profile-links a { text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: .15rem; }
@@ -79,4 +79,42 @@ h2 { color: var(--section-accent); }
   .cv-entry { break-inside: avoid; }
   .cv-date, .cv-role, .publication-venue { color: #444; }
   a { color: inherit; }
+}
+
+/* ASCII plots share the intro grid but stay behind all selectable text. */
+body:has(.ascii-field) { isolation: isolate; }
+.ascii-field, .ascii-surface {
+  pointer-events: none;
+  user-select: none;
+  z-index: -1;
+}
+.ascii-field { position: fixed; inset: 0; width: 100%; height: 100%; }
+.ascii-surface { display: none; }
+@media screen and (forced-colors: none) {
+  .cv-intro:has(.ascii-surface[data-drawn]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 41%;
+    column-gap: 1.25rem;
+    align-items: center;
+  }
+  .ascii-surface[data-drawn] {
+    display: block;
+    grid-area: 1 / 2 / 5 / 3;
+    width: 100%;
+    height: 15rem;
+    min-width: 0;
+  }
+}
+@media (max-width: 740px) {
+  .cv-intro:has(.ascii-surface[data-drawn]) { grid-template-columns: 13rem minmax(0, 1fr); }
+  .cv-intro h1, .cv-intro p { grid-column: 1 / -1; }
+  .ascii-surface[data-drawn] { grid-area: 4 / 2; height: 7rem; }
+}
+@media (max-width: 465px) {
+  .cv-intro:has(.ascii-surface[data-drawn]) { display: block; }
+  .ascii-surface[data-drawn] { height: 8rem; margin-top: 1rem; }
+  .cv-intro:has(.ascii-surface[data-drawn]) + .cv-section { margin-top: 1.6rem; }
+}
+@media print, (forced-colors: active) {
+  .ascii-surface, .ascii-field { display: none; }
 }

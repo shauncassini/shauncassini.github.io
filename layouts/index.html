@@ -1,5 +1,7 @@
 {{ define "main" }}
 {{ $profile := .Site.Data.profile }}
+<canvas class="ascii-field" aria-hidden="true"></canvas>
+<script defer src="{{ "ascii-field.js" | relURL }}"></script>
 <article class="home cv">
   <div class="cv-intro">
     <h1>{{ $profile.name }}</h1>
@@ -8,6 +10,7 @@
     <ul class="profile-links" aria-label="Profile links">
       {{ range $profile.links }}<li><a href="{{ .url }}">{{ .label }} <span aria-hidden="true">↗</span></a></li>{{ end }}
     </ul>
+    <canvas class="ascii-surface" aria-hidden="true"></canvas>
   </div>
   {{ range $profile.sections }}
     {{ if and .enabled (in (slice "experience" "education" "publications" "writing") .kind) }}

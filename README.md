@@ -1,6 +1,6 @@
 # Personal website
 
-Hugo site for [shauncassini.github.io](https://shauncassini.github.io/), using a vendored copy of the Terminal theme.
+Hugo site for [shauncassini.com](https://shauncassini.com/), using a vendored copy of the Terminal theme.
 
 ## Editing in the browser
 
@@ -39,4 +39,4 @@ hugo --minify --cleanDestinationDir --destination _site
 
 Pull requests build the site and attach a `website` artifact for review. Changes to `main` publish the generated site to `gh-pages`. The historical `public/` directory is not used as build input or as the deployment destination. Do not deploy the repository itself; only the Hugo output should be published.
 
-The repository currently uses the GitHub Pages URL. When configuring a custom domain, add it to `static/CNAME`, update `baseURL` in `config.toml`, and configure the domain in GitHub Pages and DNS together.
+The custom domain is `shauncassini.com`. Keep `static/CNAME` in the published output so deployments retain the domain binding. GoDaddy DNS must point the apex A records at GitHub Pages and `www` at `shauncassini.github.io`; GitHub Pages handles the domain and HTTPS certificate.
